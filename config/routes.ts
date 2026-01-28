@@ -37,19 +37,21 @@
 		icon: 'ArrowsAltOutlined',
 	},
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
+	// 🔥 MENU MỚI THÊM
+	{
+		path: '/bai-tap-1',
+		name: 'Bài tập 1',
+		component: './BaiTap1',
+		icon: 'ExperimentOutlined',
+	},
+
+	{
+	path: '/bai-tap-2',
+	name: 'Bài tập 2',
+	component: './BaiTap2',
+	icon: 'CheckSquareOutlined',
+},
+
 
 	{
 		path: '/notification',
